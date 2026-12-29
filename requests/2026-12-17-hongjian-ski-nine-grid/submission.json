@@ -1,0 +1,346 @@
+{
+  "format": "stepniang-submission",
+  "version": 4,
+  "exportedAt": "2026-12-17T06:51:43Z",
+  "public": {
+    "author": {
+      "mode": "new",
+      "id": null,
+      "updateProfile": false,
+      "profile": {
+        "name": "鸿渐",
+        "tagline": "",
+        "bio": "",
+        "email": "",
+        "links": []
+      },
+      "baseline": null,
+      "changes": [],
+      "avatarAction": "keep",
+      "avatar": null
+    },
+    "works": [
+      {
+        "attachment": {
+          "id": "2110d2da-4475-41d5-bbcf-fdd8b95ad5b6",
+          "path": "files/2110d2da-4475-41d5-bbcf-fdd8b95ad5b6.png",
+          "name": "阶跃娘滑雪_坡顶眺望.png",
+          "bytes": 2367167,
+          "width": 1254,
+          "height": 1254,
+          "sha256": "e85fdd4e7a0e611f57acf42df68afa1908c24b06b5a84c1224ef63d92c617f3a"
+        },
+        "title": "滑雪日记·坡顶眺望",
+        "category": "插画",
+        "tags": [
+          "滑雪",
+          "冬日",
+          "雪场"
+        ],
+        "license": "CC BY-NC-SA 4.0",
+        "source": "",
+        "credits": [
+          "@self"
+        ],
+        "createdDate": "2026-12-17",
+        "archive": {
+          "characterId": "community",
+          "outfitIds": [],
+          "referenceKind": "artwork",
+          "detailLabel": ""
+        }
+      },
+      {
+        "attachment": {
+          "id": "b4877867-f81c-484a-89ed-b3b569da01ab",
+          "path": "files/b4877867-f81c-484a-89ed-b3b569da01ab.png",
+          "name": "阶跃娘滑雪_双板滑来.png",
+          "bytes": 2447323,
+          "width": 1254,
+          "height": 1254,
+          "sha256": "49369cdfb765602c4bb5a55e3b9b42740365bc5ff179a07603208b6211883ce2"
+        },
+        "title": "滑雪日记·双板滑来",
+        "category": "插画",
+        "tags": [
+          "滑雪",
+          "冬日",
+          "雪场"
+        ],
+        "license": "CC BY-NC-SA 4.0",
+        "source": "",
+        "credits": [
+          "@self"
+        ],
+        "createdDate": "2026-12-17",
+        "archive": {
+          "characterId": "community",
+          "outfitIds": [],
+          "referenceKind": "artwork",
+          "detailLabel": ""
+        }
+      },
+      {
+        "attachment": {
+          "id": "a19e2af5-806c-412c-bd35-58964256b6df",
+          "path": "files/a19e2af5-806c-412c-bd35-58964256b6df.png",
+          "name": "阶跃娘滑雪_单板刻滑.png",
+          "bytes": 2585367,
+          "width": 1254,
+          "height": 1254,
+          "sha256": "a8ce313cf3e53e9528522ce3d8cd84f6740968e71055b32040f0b8c8faa398e1"
+        },
+        "title": "滑雪日记·单板刻滑",
+        "category": "插画",
+        "tags": [
+          "滑雪",
+          "冬日",
+          "雪场"
+        ],
+        "license": "CC BY-NC-SA 4.0",
+        "source": "",
+        "credits": [
+          "@self"
+        ],
+        "createdDate": "2026-12-17",
+        "archive": {
+          "characterId": "community",
+          "outfitIds": [],
+          "referenceKind": "artwork",
+          "detailLabel": ""
+        }
+      },
+      {
+        "attachment": {
+          "id": "f23e5022-c345-4e0c-9e25-cbb463b006bf",
+          "path": "files/f23e5022-c345-4e0c-9e25-cbb463b006bf.png",
+          "name": "阶跃娘滑雪_跳台腾空.png",
+          "bytes": 2621963,
+          "width": 1254,
+          "height": 1254,
+          "sha256": "7192248b043823ff08f7391a5bb45180a3444bb0fd493f0bbc6aa5c0e10d0198"
+        },
+        "title": "滑雪日记·跳台腾空",
+        "category": "插画",
+        "tags": [
+          "滑雪",
+          "冬日",
+          "雪场"
+        ],
+        "license": "CC BY-NC-SA 4.0",
+        "source": "",
+        "credits": [
+          "@self"
+        ],
+        "createdDate": "2026-12-17",
+        "archive": {
+          "characterId": "community",
+          "outfitIds": [],
+          "referenceKind": "artwork",
+          "detailLabel": ""
+        }
+      },
+      {
+        "attachment": {
+          "id": "32074f0d-ec10-4729-a77c-46557c6cf319",
+          "path": "files/32074f0d-ec10-4729-a77c-46557c6cf319.png",
+          "name": "阶跃娘滑雪_摔倒懊恼.png",
+          "bytes": 2667677,
+          "width": 1254,
+          "height": 1254,
+          "sha256": "8d798a27dccc46f0b3336a531872e411a7d4a11c1cc39935192694fa092e8031"
+        },
+        "title": "滑雪日记·摔倒懊恼",
+        "category": "插画",
+        "tags": [
+          "滑雪",
+          "冬日",
+          "雪场"
+        ],
+        "license": "CC BY-NC-SA 4.0",
+        "source": "",
+        "credits": [
+          "@self"
+        ],
+        "createdDate": "2026-12-17",
+        "archive": {
+          "characterId": "community",
+          "outfitIds": [],
+          "referenceKind": "artwork",
+          "detailLabel": ""
+        }
+      },
+      {
+        "attachment": {
+          "id": "42ff8fc8-56bf-4899-9843-2cf1c94fcc05",
+          "path": "files/42ff8fc8-56bf-4899-9843-2cf1c94fcc05.png",
+          "name": "阶跃娘滑雪_缆车悬空.png",
+          "bytes": 2763336,
+          "width": 1254,
+          "height": 1254,
+          "sha256": "b4a874c640279469381aa303d3b71ca09eb80407a464a00e7a7898c0757d67e5"
+        },
+        "title": "滑雪日记·缆车悬空",
+        "category": "插画",
+        "tags": [
+          "滑雪",
+          "冬日",
+          "雪场"
+        ],
+        "license": "CC BY-NC-SA 4.0",
+        "source": "",
+        "credits": [
+          "@self"
+        ],
+        "createdDate": "2026-12-17",
+        "archive": {
+          "characterId": "community",
+          "outfitIds": [],
+          "referenceKind": "artwork",
+          "detailLabel": ""
+        }
+      },
+      {
+        "attachment": {
+          "id": "5729449b-efa3-46d1-adbe-f10b5fbe74b3",
+          "path": "files/5729449b-efa3-46d1-adbe-f10b5fbe74b3.png",
+          "name": "阶跃娘滑雪_雪屋热可可.png",
+          "bytes": 2601135,
+          "width": 1254,
+          "height": 1254,
+          "sha256": "1cdfce4fde23734c1fcbded48f208d9a4584b36c1015224a43bf5ea1aa847c28"
+        },
+        "title": "滑雪日记·雪屋热可可",
+        "category": "插画",
+        "tags": [
+          "滑雪",
+          "冬日",
+          "雪场"
+        ],
+        "license": "CC BY-NC-SA 4.0",
+        "source": "",
+        "credits": [
+          "@self"
+        ],
+        "createdDate": "2026-12-17",
+        "archive": {
+          "characterId": "community",
+          "outfitIds": [],
+          "referenceKind": "artwork",
+          "detailLabel": ""
+        }
+      },
+      {
+        "attachment": {
+          "id": "61afb542-2c56-4476-b436-fb11cd4764e6",
+          "path": "files/61afb542-2c56-4476-b436-fb11cd4764e6.png",
+          "name": "阶跃娘滑雪_黄昏回眸.png",
+          "bytes": 2616332,
+          "width": 1254,
+          "height": 1254,
+          "sha256": "703de24bb79ae7342fc3d5de4622f4d1e80ac58e8a9cc4433617d120f199e3bf"
+        },
+        "title": "滑雪日记·黄昏回眸",
+        "category": "插画",
+        "tags": [
+          "滑雪",
+          "冬日",
+          "雪场"
+        ],
+        "license": "CC BY-NC-SA 4.0",
+        "source": "",
+        "credits": [
+          "@self"
+        ],
+        "createdDate": "2026-12-17",
+        "archive": {
+          "characterId": "community",
+          "outfitIds": [],
+          "referenceKind": "artwork",
+          "detailLabel": ""
+        }
+      },
+      {
+        "attachment": {
+          "id": "0afe7fcc-1304-471e-9be0-82b826ab027e",
+          "path": "files/0afe7fcc-1304-471e-9be0-82b826ab027e.png",
+          "name": "阶跃娘滑雪_晚霞比耶.png",
+          "bytes": 2629888,
+          "width": 1254,
+          "height": 1254,
+          "sha256": "19fcaae377de5bc6c7a22bd8fb1ac3f45f0cd3644f94a24ea4bf44894ee0479f"
+        },
+        "title": "滑雪日记·晚霞比耶",
+        "category": "插画",
+        "tags": [
+          "滑雪",
+          "冬日",
+          "雪场"
+        ],
+        "license": "CC BY-NC-SA 4.0",
+        "source": "",
+        "credits": [
+          "@self"
+        ],
+        "createdDate": "2026-12-17",
+        "archive": {
+          "characterId": "community",
+          "outfitIds": [],
+          "referenceKind": "artwork",
+          "detailLabel": ""
+        }
+      }
+    ]
+  },
+  "review": {
+    "githubLoginClaim": "nillikechatchat",
+    "bindingStatus": "unverified",
+    "works": [
+      {
+        "id": "2110d2da-4475-41d5-bbcf-fdd8b95ad5b6",
+        "creationMethod": "AI 生成",
+        "note": "清晨雪场坡顶，单板插在雪堆里，她遮额远眺雪道"
+      },
+      {
+        "id": "b4877867-f81c-484a-89ed-b3b569da01ab",
+        "creationMethod": "AI 生成",
+        "note": "她踩双板从坡上滑来，犁出两道雪雾"
+      },
+      {
+        "id": "a19e2af5-806c-412c-bd35-58964256b6df",
+        "creationMethod": "AI 生成",
+        "note": "压刃刻滑大回转，雪粉划出弧形喷射"
+      },
+      {
+        "id": "f23e5022-c345-4e0c-9e25-cbb463b006bf",
+        "creationMethod": "AI 生成",
+        "note": "小跳台跃起定格，蓝天背景下发丝雪粉飞扬"
+      },
+      {
+        "id": "32074f0d-ec10-4729-a77c-46557c6cf319",
+        "creationMethod": "AI 生成",
+        "note": "摔坐在雪地里，护目镜滑到鼻尖，鼓脸懊恼"
+      },
+      {
+        "id": "42ff8fc8-56bf-4899-9843-2cf1c94fcc05",
+        "creationMethod": "AI 生成",
+        "note": "坐在开放缆车吊椅上晃脚，俯瞰雪道小镇"
+      },
+      {
+        "id": "5729449b-efa3-46d1-adbe-f10b5fbe74b3",
+        "creationMethod": "AI 生成",
+        "note": "原木雪屋窗前捧热可可呵白气，暖光镀边"
+      },
+      {
+        "id": "61afb542-2c56-4476-b436-fb11cd4764e6",
+        "creationMethod": "AI 生成",
+        "note": "夕阳金粉雪道回眸一望，逆光镶金边"
+      },
+      {
+        "id": "0afe7fcc-1304-471e-9be0-82b826ab027e",
+        "creationMethod": "AI 生成",
+        "note": "晚霞雪山前双手比耶蹦跳收尾"
+      }
+    ]
+  }
+}
